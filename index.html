@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maicon Miranda | Personal Trainer – Acompanhamento de verdade</title>
+<meta name="claude:search" content="Landing page de vendas em português para um personal trainer. Tem apresentação, método de treino, o que o aluno recebe, passos para começar, perguntas frequentes e botões de WhatsApp. Visual esportivo em azul-marinho, azul-claro e laranja, com fotos do profissional.">
+<meta name="description" content="Personal trainer pós-graduado em Biomecânica, com mais de 150 mulheres acompanhadas. Treino com técnica, intensidade e acompanhamento real. Agende sua avaliação.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1068; --navy-d:#070b45; --blue:#7fd3f0; --orange:#ff7a1a; --orange-d:#e5650a;
+  --ink:#141733; --muted:#5b5f7a; --bg:#fff; --soft:#f4f6fb; --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.display{font-family:'Barlow Condensed',Impact,sans-serif;font-style:italic;font-weight:900;text-transform:uppercase;letter-spacing:.5px;line-height:1.02}
+h2.display{font-size:clamp(34px,5vw,54px);color:var(--navy)}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;font-size:17px;padding:18px 32px;border-radius:999px;box-shadow:0 10px 28px rgba(255,122,26,.35);transition:.2s;border:0;cursor:pointer}
+.btn:hover{background:var(--orange-d);transform:translateY(-2px)}
+.btn.sm{padding:11px 22px;font-size:15px;box-shadow:none}
+.btn.ghost{background:transparent;color:var(--navy);box-shadow:none;border:2px solid var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+section{padding:90px 0}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e8eaf3}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:46px;width:auto}
+.brand b{font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-size:24px;color:var(--navy);text-transform:uppercase;line-height:1}
+nav{display:flex;gap:28px;font-weight:500;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--navy)}
+@media(max-width:820px){nav{display:none}}
+
+/* hero */
+.hero{padding:50px 0 0;background:linear-gradient(180deg,#fff 0,#eef3fb 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:end}
+.hero-text{padding-bottom:70px}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #dfe4f3;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:22px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--orange);display:block}
+.hero h1{font-size:clamp(42px,6.4vw,76px);color:var(--navy);margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--orange)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:30px}
+.hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.proof{display:flex;gap:34px;margin-top:38px;flex-wrap:wrap}
+.proof div strong{display:block;font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-size:40px;color:var(--navy);line-height:1}
+.proof div span{font-size:13px;color:var(--muted)}
+.hero-img{position:relative;align-self:end}
+.hero-img::before{content:"";position:absolute;left:50%;bottom:0;width:92%;aspect-ratio:1;transform:translateX(-50%);background:var(--blue);border-radius:50%;opacity:.35}
+.hero-img img{position:relative;max-height:640px;margin:0 auto;mix-blend-mode:multiply}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-text{padding-bottom:20px}.hero-img img{max-height:460px}}
+
+/* marquee strip */
+.strip{background:var(--navy);color:#fff;padding:18px 0;overflow:hidden;white-space:nowrap}
+.strip span{display:inline-block;font-family:'Barlow Condensed';font-style:italic;font-weight:800;text-transform:uppercase;font-size:22px;letter-spacing:1px;padding:0 26px}
+.strip span b{color:var(--orange);margin-left:52px}
+.strip-inner{display:inline-block;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* pain */
+.pain{background:#fff}
+.center{text-align:center;max-width:760px;margin:0 auto 50px}
+.center p{color:var(--muted);font-size:18px;margin-top:16px}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.g3,.g4,.g2{grid-template-columns:1fr}}
+.card{background:var(--soft);border-radius:var(--r);padding:28px}
+.card .x{width:38px;height:38px;border-radius:50%;background:#ffe9d9;color:var(--orange);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.card h3{font-size:19px;color:var(--navy);margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+.turn{margin-top:46px;text-align:center;font-size:22px;font-weight:600;color:var(--navy)}
+.turn em{font-style:normal;color:var(--orange)}
+
+/* about */
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.about-img{position:relative}
+.about-img::after{content:"";position:absolute;inset:auto -14px -14px auto;width:70%;height:70%;border:4px solid var(--orange);border-radius:var(--r);z-index:0}
+.about-img img{position:relative;z-index:1;border-radius:var(--r);width:100%}
+.about p{color:var(--muted);font-size:17px;margin-top:16px}
+.about p strong{color:var(--ink)}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.creds span{background:#fff;border:1px solid #dfe4f3;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--navy)}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+
+/* method */
+.method .card{background:#fff;border:1px solid #e6e9f4;box-shadow:0 8px 24px rgba(11,16,104,.05)}
+.num{font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-size:50px;color:var(--orange);line-height:1;margin-bottom:8px}
+
+/* what you get */
+.dark{background:var(--navy-d);color:#fff}
+.dark h2.display{color:#fff}
+.dark .center p{color:#b9bfe6}
+.dark .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.dark .card h3{color:#fff}
+.dark .card p{color:#b9bfe6}
+.ic{font-size:28px;margin-bottom:10px}
+
+/* steps */
+.steps{counter-reset:s;max-width:820px;margin:0 auto;display:grid;gap:18px}
+.step{display:flex;gap:22px;align-items:flex-start;background:var(--soft);border-radius:var(--r);padding:26px}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:'Barlow Condensed';font-style:italic;font-weight:900;font-size:28px}
+.step h3{color:var(--navy);font-size:20px;margin-bottom:4px}
+.step p{color:var(--muted)}
+
+/* for who */
+.who{background:var(--soft)}
+.list{list-style:none;display:grid;gap:14px}
+.list li{display:flex;gap:12px;font-size:17px}
+.list li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:800;margin-top:2px}
+.list.no li::before{content:"✕";background:#c9cde3;color:var(--navy)}
+.panel{background:#fff;border-radius:var(--r);padding:34px;border:1px solid #e6e9f4}
+.panel h3{font-size:22px;color:var(--navy);margin-bottom:20px}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{border-bottom:1px solid #e3e6f2;padding:22px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--orange);line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted)}
+
+/* final cta */
+.final{background:linear-gradient(135deg,var(--navy) 0,var(--navy-d) 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--orange);opacity:.18}
+.final h2{color:#fff;margin-bottom:18px;position:relative}
+.final p{max-width:640px;margin:0 auto 32px;color:#cfd4f5;font-size:19px;position:relative}
+.final .btn{position:relative}
+.final small{display:block;margin-top:18px;color:#9aa1d6;position:relative}
+
+footer{background:#04072b;color:#8a90c4;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:50px;background:#fff;border-radius:10px;padding:4px}
+
+.float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.28);transition:.2s}
+.float:hover{transform:scale(1.08)}
+.float svg{width:34px;height:34px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+
+.i{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+.creds span{display:inline-flex;align-items:center;gap:8px}
+.creds .i{font-size:17px;color:var(--orange)}
+.ic{width:52px;height:52px;border-radius:14px;background:rgba(255,122,26,.16);color:var(--orange);display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.card .x .i{font-size:18px}
+.ph{display:flex;align-items:center;gap:10px}
+.ph .i{font-size:26px;padding:5px;border-radius:50%;background:var(--orange);color:#fff;stroke-width:3}
+.ph.no .i{background:#c9cde3;color:var(--navy)}
+.list li::before{content:"";background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 18l-5-5'/%3E%3C/svg%3E") center/14px no-repeat}
+.list.no li::before{background:#c9cde3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b1068' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center/13px no-repeat}
+.burger{display:none;width:46px;height:46px;border:0;background:var(--soft);border-radius:12px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2.5px;border-radius:2px;background:var(--navy);transition:.25s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+.burger[aria-expanded=true] span:nth-child(1){top:22px;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.mobile-menu{display:none}
+@media(max-width:820px){
+  .burger{display:block}
+  header .wrap>.btn{display:none}
+  .mobile-menu{display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid #e8eaf3;box-shadow:0 18px 30px rgba(11,16,104,.12);padding:8px 22px 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.3s}
+  .mobile-menu.open{max-height:420px;opacity:1;visibility:visible}
+  .mobile-menu a:not(.btn){padding:16px 0;border-bottom:1px solid #eef0f7;font-weight:600;font-size:17px;color:var(--navy)}
+  .mobile-menu .btn{margin-top:18px}
+}
+
+.results{background:var(--soft)}
+.carousel{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 18px;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 auto;min-width:0;scroll-snap-align:center;background:#fff;border-radius:var(--r);padding:8px;box-shadow:0 10px 28px rgba(11,16,104,.12)}
+.slide img{height:480px;width:auto;max-width:none;border-radius:10px}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:50px;height:50px;border-radius:50%;border:0;background:var(--orange);color:#fff;font-size:24px;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:.2s}
+.cbtn:hover{background:var(--orange-d)}
+.cbtn .i{stroke-width:3}
+.cbtn.prev{left:-14px}.cbtn.next{right:-14px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.dots button{width:9px;height:9px;border-radius:99px;border:0;background:#c9cde3;cursor:pointer;padding:0;transition:.25s}
+.dots button.on{width:26px;background:var(--orange)}
+@media(max-width:700px){.slide img{height:400px}.cbtn{width:42px;height:42px}.cbtn.prev{left:2px}.cbtn.next{right:2px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-dumb" viewBox="0 0 24 24"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 18l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol></defs></svg>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="brand"><img src="img/logo.png" alt="Logo Maicon Miranda"><b>Maicon Miranda</b></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#metodo">Método</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a href="#" class="btn sm wpp">Quero minha vaga</a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mm"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mm">
+    <a href="#sobre">Sobre</a>
+    <a href="#resultados">Resultados</a>
+      <a href="#metodo">Método</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#" class="btn wpp">Quero minha vaga</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="tag"><i></i> Vagas limitadas para acompanhamento individual</span>
+      <h1 class="display">Seu corpo vai mudar. Mas o que realmente <em>muda é você.</em></h1>
+      <p class="lead">Treinamento com técnica, intensidade e acompanhamento de verdade, com um personal pós-graduado em Biomecânica que já ajudou mais de 150 mulheres a conquistar o corpo e a confiança que queriam.</p>
+      <div class="cta-row">
+        <a href="#" class="btn wpp">Quero começar minha transformação →</a>
+        <a href="#sobre" class="btn ghost">Conhecer o Maicon</a>
+      </div>
+      <div class="proof">
+        <div><strong>+150</strong><span>mulheres acompanhadas</span></div>
+        <div><strong>5 anos</strong><span>transformando vidas</span></div>
+        <div><strong>Pós</strong><span>em Biomecânica</span></div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="img/maicon-1.png" alt="Maicon Miranda, personal trainer, de braços cruzados"></div>
+  </div>
+</div>
+
+<div class="strip"><div class="strip-inner">
+  <span>Técnica <b>•</b></span><span>Intensidade <b>•</b></span><span>Constância <b>•</b></span><span>Acompanhamento real <b>•</b></span><span>Resultado <b>•</b></span>
+  <span>Técnica <b>•</b></span><span>Intensidade <b>•</b></span><span>Constância <b>•</b></span><span>Acompanhamento real <b>•</b></span><span>Resultado <b>•</b></span>
+  <span>Técnica <b>•</b></span><span>Intensidade <b>•</b></span><span>Constância <b>•</b></span><span>Acompanhamento real <b>•</b></span><span>Resultado <b>•</b></span>
+  <span>Técnica <b>•</b></span><span>Intensidade <b>•</b></span><span>Constância <b>•</b></span><span>Acompanhamento real <b>•</b></span><span>Resultado <b>•</b></span>
+</div></div>
+
+<!-- PAIN -->
+<section class="pain">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Você se identifica?</span>
+      <h2 class="display">Já tentou de tudo e o resultado não veio?</h2>
+      <p>Se você já começou e parou várias vezes, o problema provavelmente não é você. É a falta de um caminho feito pra você.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Treino genérico</h3><p>Planilha copiada, vídeo da internet, treino igual ao da amiga. Nada pensado pro seu corpo, sua rotina e seus objetivos.</p></div>
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Ninguém corrige você</h3><p>Sem alguém olhando sua execução, o esforço vira desperdício, ou pior: vira dor e lesão.</p></div>
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Começa forte e desanima</h3><p>Sem acompanhamento e sem estratégia, a motivação acaba na segunda semana e você volta pro ponto zero.</p></div>
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Promessas milagrosas</h3><p>Dietas relâmpago, “30 dias pro corpo dos sonhos”. Frustração garantida e efeito sanfona de brinde.</p></div>
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Medo de não dar conta</h3><p>Limitações, dores, vergonha na academia. Você sente que não é pra você, mas é.</p></div>
+      <div class="card reveal"><div class="x"><svg class="i"><use href="#i-x"/></svg></div><h3>Sente que está estagnada</h3><p>Treina, se esforça, mas o espelho não responde. Falta método, ajuste e progressão.</p></div>
+    </div>
+    <p class="turn reveal">A boa notícia: existe um jeito certo de fazer. <em>E você não precisa fazer sozinha.</em></p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="sobre">
+  <div class="wrap">
+    <div class="about-img reveal"><img src="img/maicon-2.png" alt="Maicon Miranda em pé, de regata cinza"></div>
+    <div class="reveal">
+      <span class="eyebrow">Quem vai cuidar do seu resultado</span>
+      <h2 class="display">Prazer, eu sou o Maicon Miranda</h2>
+      <p>Sou profissional de Educação Física, personal trainer, esposo, pai de um menino e <strong>alguém apaixonado pelo que faz</strong>.</p>
+      <p>Há 5 anos transformo vidas através do treinamento físico. Já acompanhei <strong>mais de 150 mulheres</strong> que superaram limites e descobriram uma versão mais forte e confiante de si mesmas.</p>
+      <p>Sou pós-graduado em <strong>Biomecânica</strong>, porque acredito que quem trabalha com pessoas precisa estudar, se aperfeiçoar e entender como o corpo realmente funciona.</p>
+      <p>Meu trabalho vai muito além de montar treino e contar repetição. Eu conheço cada aluna, entendo suas dificuldades, <strong>respeito suas limitações</strong> e encontro a estratégia certa pra ela evoluir.</p>
+      <div class="creds"><span><svg class="i"><use href="#i-cap"/></svg> Pós em Biomecânica</span><span><svg class="i"><use href="#i-dumb"/></svg> Educação Física</span><span><svg class="i"><use href="#i-users"/></svg> +150 alunas</span><span><svg class="i"><use href="#i-clock"/></svg> 5 anos de experiência</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="resultados">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Resultados reais</span>
+      <h2 class="display">Cada foto é uma história de esforço e superação</h2>
+      <p>Alunos de verdade, com técnica, constância e acompanhamento. Os próximos resultados podem ser os seus.</p>
+    </div>
+    <div class="carousel reveal">
+      <button class="cbtn prev" aria-label="Anterior"><svg class="i"><use href="#i-left"/></svg></button>
+      <div class="track" tabindex="0" aria-label="Carrossel de resultados">
+<figure class="slide"><img src="img/resultado-10.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-12.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-4.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-5.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-6.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-7.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-9.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-8.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+<figure class="slide"><img src="img/resultado-11.png" alt="Resultado de aluno do Maicon, antes e depois" loading="lazy"></figure>
+      </div>
+      <button class="cbtn next" aria-label="Próximo"><svg class="i"><use href="#i-right"/></svg></button>
+    </div>
+    <div class="dots" id="dots"></div>
+    <div style="text-align:center;margin-top:34px" class="reveal"><a href="#" class="btn wpp">Quero ser o próximo resultado →</a></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="method" id="metodo">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">O método</span>
+      <h2 class="display">Sem fórmula mágica. Só o básico bem feito.</h2>
+      <p>Não vendo atalho nem promessa de resultado da noite pro dia. Entrego o que funciona de verdade, e que dura.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card reveal"><div class="num">01</div><h3>Técnica</h3><p>Execução correta, guiada por Biomecânica, para você render mais e treinar com segurança.</p></div>
+      <div class="card reveal"><div class="num">02</div><h3>Intensidade</h3><p>Esforço na medida certa, com progressão. Treino bom desafia, mas respeita seu corpo.</p></div>
+      <div class="card reveal"><div class="num">03</div><h3>Constância</h3><p>Resultado vem de repetição. Eu construo a rotina que você consegue manter.</p></div>
+      <div class="card reveal"><div class="num">04</div><h3>Acompanhamento</h3><p>Alguém olhando, ajustando e cobrando. Você não está sozinha em nenhum treino.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="dark">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">O que você recebe</span>
+      <h2 class="display">Mais do que um treino. Um acompanhamento completo.</h2>
+      <p>Atenção, conhecimento e responsabilidade em cada etapa da sua evolução.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-target"/></svg></div><h3>Avaliação individual</h3><p>Entendo seu histórico, rotina, objetivos e limitações antes de montar qualquer coisa.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-list"/></svg></div><h3>Treino sob medida</h3><p>Planejado pra você, não copiado de ninguém, com base em biomecânica e no seu momento.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-eye"/></svg></div><h3>Correção de execução</h3><p>Cada movimento ajustado pra gerar resultado e proteger suas articulações.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-trend"/></svg></div><h3>Evolução monitorada</h3><p>Ajustes constantes conforme você progride. Nada de treino parado no tempo.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-shield"/></svg></div><h3>Respeito às suas limitações</h3><p>Dor, lesão, insegurança, pouco tempo. Tudo entra na estratégia, nada é desculpa.</p></div>
+      <div class="card reveal"><div class="ic"><svg class="i"><use href="#i-zap"/></svg></div><h3>Confiança de verdade</h3><p>Você muda o corpo e muda a forma como se enxerga. Esse é o resultado que fica.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="display">Começar é simples</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div><h3>Chame no WhatsApp</h3><p>Clique no botão, conte um pouco sobre você e seu objetivo. Sem compromisso.</p></div></div>
+      <div class="step reveal"><div><h3>Conversa e avaliação</h3><p>Entendo onde você está, o que já tentou e o que precisa mudar.</p></div></div>
+      <div class="step reveal"><div><h3>Plano feito pra você</h3><p>Montamos a estratégia ideal para seu corpo, sua rotina e suas metas.</p></div></div>
+      <div class="step reveal"><div><h3>Treino com acompanhamento</h3><p>Você treina, eu corrijo, ajusto e te levo mais longe do que imaginava.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHO -->
+<section class="who">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Pra quem é</span><h2 class="display">Esse acompanhamento é pra você se…</h2></div>
+    <div class="grid g2">
+      <div class="panel reveal">
+        <h3 class="ph"><svg class="i"><use href="#i-check"/></svg> É pra você</h3>
+        <ul class="list">
+          <li>Quer emagrecer, definir ou ganhar massa com orientação séria</li>
+          <li>Já tentou sozinha e não manteve a constância</li>
+          <li>Tem medo de se machucar ou alguma limitação física</li>
+          <li>Quer alguém que acompanhe de verdade, não só passe planilha</li>
+          <li>Está pronta pra se comprometer com o processo</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <h3 class="ph no"><svg class="i"><use href="#i-x"/></svg> Não é pra você</h3>
+        <ul class="list no">
+          <li>Busca resultado mágico em 7 dias</li>
+          <li>Quer promessa fácil, sem esforço</li>
+          <li>Não está disposta a ser constante</li>
+          <li>Prefere treino genérico e sem acompanhamento</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="center reveal"><span class="eyebrow">Dúvidas frequentes</span><h2 class="display">Antes de decidir</h2></div>
+    <div class="faq reveal">
+      <details><summary>Nunca treinei. Posso começar?</summary><p>Pode e deve. Cada aluna começa no seu nível. O treino é adaptado ao seu condicionamento, e a evolução é progressiva e segura.</p></details>
+      <details><summary>Tenho dor ou alguma limitação. Consigo treinar?</summary><p>Esse é justamente um dos meus focos. Com a formação em Biomecânica, respeito suas limitações e construo o treino em torno delas.</p></details>
+      <details><summary>Em quanto tempo vejo resultado?</summary><p>Não prometo milagre. Prometo método. Com técnica, intensidade e constância, os resultados aparecem de forma consistente e se mantêm.</p></details>
+      <details><summary>Qual a diferença pra treinar sozinha ou com uma planilha?</summary><p>Acompanhamento. Alguém corrige sua execução, ajusta a carga, motiva e cobra. É isso que separa quem começa de quem chega lá.</p></details>
+      <details><summary>Como faço pra começar?</summary><p>É só clicar no botão e me chamar no WhatsApp. Conversamos, entendo seu objetivo e te apresento o melhor caminho.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="display">Daqui a 3 meses, você vai estar no mesmo lugar ou mais forte?</h2>
+    <p>Não se trata apenas de mudar um corpo. Trata-se de mudar histórias, construir confiança e mostrar do que você é capaz. Eu te acompanho em cada passo.</p>
+    <a href="#" class="btn wpp">Quero minha avaliação agora →</a>
+    <small>Atendimento individual. As vagas são limitadas para garantir acompanhamento de qualidade.</small>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.png" alt="Maicon Miranda Personal Trainer">
+    <span>© <span id="y"></span> Maicon Miranda – Personal Trainer. Todos os direitos reservados.</span>
+  </div>
+</footer>
+
+<a href="#" class="float wpp" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.300S21.800 25.800 16 25.800zm5.700-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.5c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.300c.2.200 2.200 3.400 5.300 4.700 3.100 1.200 3.100.8 3.600.8.600-.1 1.900-.8 2.100-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ====== CONFIGURAÇÃO ====== */
+// Troque pelo WhatsApp do Maicon (DDI + DDD + número, só dígitos)
+const WHATSAPP = "5500000000000";
+const MENSAGEM = "Olá Maicon! Vi seu site e quero saber mais sobre o acompanhamento.";
+/* ========================== */
+const link = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MENSAGEM)}`;
+document.querySelectorAll('.wpp').forEach(a=>{a.href=link;a.target="_blank";a.rel="noopener"});
+const b=document.querySelector('.burger'),m=document.getElementById('mm');
+const tg=o=>{m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+b.onclick=()=>tg(!m.classList.contains('open'));
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>tg(false)));
+const tr=document.querySelector('.track'),sl=[...tr.children],dt=document.getElementById('dots');
+sl.forEach((_,i)=>{const d=document.createElement('button');d.setAttribute('aria-label','Foto '+(i+1));d.onclick=()=>sl[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});dt.appendChild(d)});
+const dd=[...dt.children];
+const upd=()=>{const c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;sl.forEach((e,i)=>{const d=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(d<bd){bd=d;b=i}});dd.forEach((x,i)=>x.classList.toggle('on',i===b));return b};
+tr.addEventListener('scroll',upd,{passive:true});upd();
+const go=n=>{const i=Math.max(0,Math.min(sl.length-1,upd()+n));try{sl[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}catch(e){}};
+document.querySelector('.cbtn.prev').onclick=()=>go(-1);
+document.querySelector('.cbtn.next').onclick=()=>go(1);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+document.getElementById('y').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
